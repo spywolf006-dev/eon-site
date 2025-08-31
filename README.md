@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EON</title>
+    <title>SOMOS A EON</title>
 </head>
 <body>
     <header>
         <h1>EON</h1>
-        <p>Bem-vindo à EON. Nossa missão é democratizar o conhecimento para construir um futuro mais justo e equitativo. Analisamos dados complexos e os transformamos em informações claras e acessíveis para todos. Aqui, a verdade é a nossa prioridade, e a transparência, a nossa ferramenta. Junte-se a nós para entender o mundo e exigir a mudança.</p>
+        <p>Bem-vindo à EON essa é a sigla para "Entidade de Observação Neutra". Nossa missão é democratizar o conhecimento para construir um futuro mais justo e equitativo. Analisamos dados complexos e os transformamos em informações claras e acessíveis para todos. Aqui, a verdade é a nossa prioridade, e a transparência, a nossa ferramenta. Junte-se a nós para entender o mundo e exigir a mudança.</p>
     </header>
 
     <main>
